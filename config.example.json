@@ -1,0 +1,35 @@
+{
+  "info_keywords": [
+    "información",
+    "info",
+    "más detalles",
+    "quiero saber",
+    "me interesa",
+    "consulta"
+  ],
+  "join_keywords": [
+    "asociarme",
+    "quiero asociarme",
+    "quiero ser socio",
+    "afiliarme",
+    "inscribirme"
+  ],
+  "unsubscribe_keywords": [
+    "desafiliarme",
+    "quiero desafiliarme",
+    "darme de baja",
+    "cancelar membresía",
+    "cancelar suscripción",
+    "quiero cancelar"
+  ],
+  "info_attachments": [
+    "./assets/kit-informativo.pdf",
+    "./assets/beneficios.jpg"
+  ],
+  "jotform_url": "https://form.jotform.com/tu-formulario",
+  "unsubscribe_jotform_url": "https://form.jotform.com/tu-formulario-baja",
+  "reply_from_name": "Equipo de Alianzas",
+  "subject_info": "Información para asociarse",
+  "subject_join": "Formulario de asociación",
+  "subject_unsubscribe": "Formulario de desafiliación"
+}
